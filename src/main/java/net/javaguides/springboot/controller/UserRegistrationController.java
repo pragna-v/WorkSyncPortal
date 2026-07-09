@@ -9,30 +9,39 @@ import org.springframework.web.bind.annotation.RequestMapping;
 import net.javaguides.springboot.dto.UserRegistrationDto;
 import net.javaguides.springboot.service.UserService;
 
+/**
+ * -------------------------------------------------------
+ * Project     : WorkSync Portal
+ * Controller  : User Registration Controller
+ * Description : Handles user registration requests.
+ * -------------------------------------------------------
+ */
 @Controller
 @RequestMapping("/registration")
 public class UserRegistrationController {
 
-	private UserService userService;
+    private final UserService userService;
 
-	public UserRegistrationController(UserService userService) {
-		super();
-		this.userService = userService;
-	}
-	
-	@ModelAttribute("user")
+    public UserRegistrationController(UserService userService) {
+        this.userService = userService;
+    }
+
+    @ModelAttribute("user")
     public UserRegistrationDto userRegistrationDto() {
         return new UserRegistrationDto();
     }
-	
-	@GetMapping
-	public String showRegistrationForm() {
-		return "registration";
-	}
-	
-	@PostMapping
-	public String registerUserAccount(@ModelAttribute("user") UserRegistrationDto registrationDto) {
-		userService.save(registrationDto);
-		return "redirect:/registration?success";
-	}
+
+    @GetMapping
+    public String showRegistrationForm() {
+        return "registration";
+    }
+
+    @PostMapping
+    public String registerUserAccount(
+            @ModelAttribute("user") UserRegistrationDto registrationDto) {
+
+        userService.save(registrationDto);
+
+        return "redirect:/registration?success";
+    }
 }

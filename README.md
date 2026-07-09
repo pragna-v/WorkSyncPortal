@@ -1,26 +1,148 @@
-# Employee Management System
-Employee Management System using Spring Boot, Spring Security, Thymeleaf and MySQL database.
+# WorkSync Portal
 
-# YouTube Video Series
-## Employee Management Module
-<ul>
-<li><a href="https://youtu.be/U7WDfoiodOg" target="_blank">Spring Boot Thymeleaf CRUD Database Real-Time Project - PART 1 </a></li>
-<li><a href="https://youtu.be/bcV0WtOoY54" target="_blank">Spring Boot Thymeleaf CRUD Database Real-Time Project - PART 2 </a></li>
-<li><a href="https://youtu.be/dlGmqzex8GE" target="_blank">Spring Boot Thymeleaf CRUD Database Real-Time Project - PART 3 </a></li>
-<li><a href="https://youtu.be/iVAZ1bK8YGI" target="_blank">Spring Boot Thymeleaf CRUD Database Real-Time Project - PART 4 </a></li>
-<li><a href="https://youtu.be/gUapbepRa24" target="_blank">Spring Boot Thymeleaf CRUD Database Real-Time Project - PART 5 </a></li>
-<li><a href="https://youtu.be/yoZpl-iBzs4" target="_blank">Spring Boot Thymeleaf CRUD Database Real-Time Project - PART 6 </a></li>
-<li><a href="https://youtu.be/dMT6K3sxCkg" target="_blank">Spring Boot Thymeleaf CRUD Database Real-Time Project - PART 7 </a></li>
-</ul>
+A web-based Employee Management System built using Java, Spring Boot, Spring Security, Thymeleaf, and MySQL. The application provides secure employee management with authentication, CRUD operations, and a responsive user interface.
 
-## Registration and Login Module
-<ul>
-<li><a href="https://youtu.be/Hk70e7KR290" target="_blank">Registration and Login with Spring Boot and Spring Security - PART 1 </a></li>
-<li><a href="https://youtu.be/JE7KaTIF1Z4" target="_blank">Registration and Login with Spring Boot and Spring Security - PART 2 </a></li>
-<li><a href="https://youtu.be/VqitTIMG5uI" target="_blank">Registration and Login with Spring Boot and Spring Security - PART 3 </a></li>
-<li><a href="https://youtu.be/uS8zA3W8p5s" target="_blank">Registration and Login with Spring Boot and Spring Security - PART 4 </a></li>
-<li><a href="https://youtu.be/hPCynjmapSo" target="_blank">Registration and Login with Spring Boot and Spring Security - PART 5 </a></li>
-<li><a href="https://youtu.be/hE_STc3eWzE" target="_blank">Registration and Login with Spring Boot and Spring Security - PART 6 </a></li>
-<li><a href="https://youtu.be/Tu3lBxlFBlM" target="_blank">Registration and Login with Spring Boot and Spring Security - PART 7 </a></li>
-<li><a href="https://youtu.be/KKjKFLKlCbc" target="_blank">Registration and Login with Spring Boot and Spring Security - PART 8 </a></li>
-</ul>
+---
+
+## Features
+
+- User Registration and Login
+- Spring Security Authentication
+- Employee Management (Create, Read, Update, Delete)
+- Search Employees
+- Responsive Bootstrap UI
+- Form Validation
+- MySQL Database Integration
+- Spring Data JPA
+- MVC Architecture
+
+---
+
+## Tech Stack
+
+- Java 17+
+- Spring Boot
+- Spring MVC
+- Spring Security
+- Spring Data JPA
+- Thymeleaf
+- MySQL
+- Maven
+- Bootstrap 5
+- HTML5
+- CSS3
+
+---
+
+## Project Structure
+
+```
+src
+├── main
+│   ├── java
+│   ├── resources
+│   │   ├── static
+│   │   ├── templates
+│   │   └── application.properties
+└── test
+```
+
+---
+
+## Prerequisites
+
+- Java JDK 17 or above
+- Maven
+- MySQL
+- IDE (IntelliJ IDEA / VS Code / Eclipse)
+
+---
+
+## Installation
+
+1. Clone the repository
+
+```bash
+git clone https://github.com/pragna-v/WorkSyncPortal.git
+```
+
+2. Navigate to the project
+
+```bash
+cd WorkSyncPortal
+```
+
+3. Configure MySQL in
+
+```
+src/main/resources/application.properties
+```
+
+Example:
+
+```properties
+spring.datasource.url=jdbc:mysql://localhost:3306/worksync_db
+spring.datasource.username=root
+spring.datasource.password=your_password
+```
+
+4. Build the project
+
+```bash
+mvn clean install
+```
+
+5. Run the application
+
+```bash
+mvn spring-boot:run
+```
+
+6. Open
+
+```
+http://localhost:8080
+```
+
+---
+
+## Screenshots
+
+Add screenshots here after running the project.
+
+- Login Page
+- Registration Page
+- Dashboard
+- Employee List
+- Add Employee
+
+---
+
+## Future Enhancements
+
+- Dashboard Analytics
+- Employee Search Filters
+- Pagination
+- REST APIs
+- Email Notifications
+- Role-Based Access Control
+- Docker Deployment
+- CI/CD Integration using GitHub Actions
+
+---
+
+## Author
+
+**Vulli Pragna**
+
+GitHub:
+https://github.com/pragna-v
+
+Email:
+vullipragna19@gmail.com
+
+---
+
+## License
+
+This project is developed for learning and portfolio purposes.

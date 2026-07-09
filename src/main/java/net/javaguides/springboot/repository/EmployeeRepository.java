@@ -5,7 +5,14 @@ import org.springframework.stereotype.Repository;
 
 import net.javaguides.springboot.model.Employee;
 
+/**
+ * -------------------------------------------------------
+ * Project     : WorkSync Portal
+ * Repository  : Employee Repository
+ * Description : Provides CRUD operations for Employee entity.
+ * -------------------------------------------------------
+ */
 @Repository
-public interface EmployeeRepository extends JpaRepository<Employee, Long>{
+public interface EmployeeRepository extends JpaRepository<Employee, Long> {
 
 }
